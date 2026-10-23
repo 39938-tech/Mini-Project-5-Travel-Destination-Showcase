@@ -1,3 +1,56 @@
 html {
     scroll-behavior: smooth;
 }
+
+body {
+    font-family: "Roboto", Arial, sans-serif;
+    background-color: #F1FAEE;
+    color: #F1F5F9;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #007C91;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 3px solid #F9F3DE;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+    color: #FFB703;
+}
+
+header p {
+    font-style: italic;
+    margin: 5px 0 15px;
+}
+
+nav a {
+    color: #FFB703;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #F1FAEE;
+}
+
+footer {
+    background-color: #123047;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: #FFB703;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #F1FAEE;
+}
